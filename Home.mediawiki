@@ -17,7 +17,7 @@ iCal4j requires a minimum of Java 1.4 due to the use of features introduced in t
 ===Download===
 
 * [https://sourceforge.net/project/platformdownload.php?group_id=107024 Releases]
-* [http://build.mnode.org/snapshots/org/mnode/ical4j/ Snapshot Builds]
+* [https://oss.sonatype.org/content/repositories/snapshots/org/mnode/ical4j/ Snapshot Builds]
 
 ==Getting Started==
 
