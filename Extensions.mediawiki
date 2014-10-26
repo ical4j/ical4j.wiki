@@ -1,0 +1,36 @@
+=Extensions=
+
+iCal4j Extensions is a Java library that provides support for widely used non-standard iCalendar objects (i.e. properties and parameters). These model extensions are implemented via the [[ModelExtensions|custom object registry]] support in iCal4j.
+
+===Usage===
+
+To add support for extensions you may register the required factories with your CalendarBuilder instance:
+
+<pre>
+        CalendarParser parser = CalendarParserFactory.getInstance().createParser();
+        
+        PropertyFactoryRegistry propertyFactoryRegistry = new PropertyFactoryRegistry();
+        propertyFactoryRegistry.register(WrTimezone.PROPERTY_NAME, WrTimezone.FACTORY);
+        propertyFactoryRegistry.register(WrCalName.PROPERTY_NAME, WrCalName.FACTORY);
+        
+        ParameterFactoryRegistry parameterFactoryRegistry = new ParameterFactoryRegistry();
+        
+        TimeZoneRegistry tzRegistry = TimeZoneRegistryFactory.getInstance().createRegistry();
+        
+        builder = new CalendarBuilder(parser, propertyFactoryRegistry, parameterFactoryRegistry, tzRegistry);
+</pre>
+
+===Minimum requirements===
+
+iCal4j Extensions requires a minimum of Java 5 due to the use of features introduced in this version. If you need to run on an earlier version of Java, consider using [http://retroweaver.sourceforge.net Retroweaver].
+
+===Project Information===
+
+* [http://build.mnode.org/projects/ical4j-extensions/ Project Home]
+* [http://ical4j.hg.sourceforge.net/hgweb/ical4j/ical4j-extensions/ Source Repository]
+* [http://build.mnode.org/projects/ical4j-extensions/apidocs/ Javadocs]
+
+===Download===
+
+* [https://sourceforge.net/projects/ical4j/files/ical4j-extensions/ Releases]
+* [http://m2.modularity.net.au/snapshots/net/fortuna/ical4j/ical4j-extensions/ Snapshot Builds]
