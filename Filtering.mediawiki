@@ -1,0 +1,1 @@
+Filters in iCal4j offer a simple mechanism for isolating Components, Properties or Parameters with specific attributes. More information is available in the [http://m2.modularity.net.au/projects/ical4j/apidocs/net/fortuna/ical4j/filter/package-summary.html API Documentation] and [http://wiki.modularity.net.au/ical4j/index.php?title=Examples#Filtering_events examples].
