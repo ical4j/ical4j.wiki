@@ -1,0 +1,112 @@
+==Introduction==
+
+iCal4j is a Java API that provides support for the iCalendar specification as defined in [http://tools.ietf.org/html/rfc2445 RFC2445]. This support includes a [[Parser]], [[Model|Object Model]] and [[Generator]] for iCalendar data streams. For more information check out the [http://ical4j.sourceforge.net/apidocs/index.html API Documentation].
+
+===Minimum requirements===
+
+iCal4j requires a minimum of Java 1.4 due to the use of features introduced in this version of Java. It may be possible to run with earlier versions, however this is not supported.
+
+===Project Information===
+
+* [http://build.mnode.org/projects/ical4j/ Project Home]
+* [http://ical4j.hg.sourceforge.net/hgweb/ical4j/ Browse Source Repository]
+* [http://build.mnode.org/projects/ical4j/apidocs/index.html API Documentation]
+* [http://sourceforge.net/forum/?group_id=107024 Support Forums]
+* [http://build.mnode.org/projects/ical4j/license.html License]
+
+===Download===
+
+* [https://sourceforge.net/project/platformdownload.php?group_id=107024 Releases]
+* [http://build.mnode.org/snapshots/org/mnode/ical4j/ Snapshot Builds]
+
+==Getting Started==
+
+* If you are new to iCal4j, follow this brief [[Tutorial|tutorial]] to help you get started.
+* The following [[Examples|examples]] demonstrate the functionality and uses of iCal4j.
+* [http://ical4j.cvs.sourceforge.net/viewvc/*checkout*/ical4j/iCal4j/etc/iCal4j_Calconnect.pdf Slides] from a recent presentation at the [http://calconnect.org CalConnect] Roundtable XIV.
+* Information relating to using iCal4j on [http://code.google.com/android/ Android] is available [[Android|here]].
+* You can also use iCal4j with [http://groovy.codehaus.org/ Groovy] - see [[Groovy|here]] for details.
+
+
+===Concepts and Types===
+
+* [[Folding|Folding long content lines]]
+* [[DateTime|Date and Time representations]]
+* [[Timezones|Working with Timezones]]
+* [[Compatibility|Compatibility with other Calendar User Agents]]
+* [[Encoding|Encoding attachments and other data]]
+* [[Filtering|Component, Property and Parameter filtering]]
+* [[Indexing|Component and Property indexing]]
+* [[Recur|Recurring events]]
+* [[ModelExtensions|Object model extensions]]
+
+===Maven 2===
+
+iCal4j now incorporates a [http://maven.apache.org Maven] 2 build process. More information on how to include iCal4j as a Maven dependency is available [[Maven2|here]].
+
+==Sub-projects==
+
+===Extensions===
+
+* [[Extensions|Non-standard properties and parameters]]
+
+===MS Outlook Timezone Definitions===
+
+* [[ZoneInfoOutlook|Timezone compatibility for MS Outlook]]
+
+===vCard===
+
+* [[VCard|vCard Support]]
+
+===CalDAV===
+* [[Connector|CalDAV / CardDAV support]]
+
+===Scheduling===
+* [[Scheduler|Event Scheduling]]
+
+===Synchronisation===
+* [[Sync|Synchronisation]]
+
+===Integration===
+* [[Integration|Enterprise Integration]]
+
+==Resources==
+
+* Information regarding code coverage and other project reports is available in the [http://build.mnode.org/projects/ical4j Project Documentation].
+
+* For information regarding specification support, please see the [[Compliance|RFC Compliance]] page.
+
+* Outstanding [https://sourceforge.net/tracker2/?group_id=107024&atid=646395 Bugs] and [https://sourceforge.net/tracker2/?group_id=107024&atid=646397 Patches]
+
+* Outstanding [http://www.rememberthemilk.com/home/benfortuna/5601635/ Tasks]
+
+* Details of future directions can be found in the [[Roadmap]].
+
+==Related Sites and Articles==
+
+* [[CUAs|Calendar User Agents]] supporting the iCalendar specification
+* [[Projects]] using iCal4j
+* [http://www.lunatech.com/archives/2006/04/19/icalendar-feeds iCalendar feeds using iCal4j]
+* [http://www.twproject.com/icalendar.page Integrate your Java agenda and iCalendar clients (Outlook) with iCal4j]
+* [http://en.wikipedia.org/ Wikipedia] on [http://en.wikipedia.org/wiki/ICalendar iCalendar].
+* [http://blogs.sun.com/arnaudq/entry/icalendar_to_xml_conversion_using iCalendar to XML conversion using ical4j]
+* [http://msdn.microsoft.com/en-us/library/ee159939.aspx MSDN iCalendar Extensions]
+
+==Frequently Asked Questions==
+
+* Answers to some common questions about iCal4j are available [[FAQ|here]]
+
+==Sitemap==
+
+A hierarchical view of this Wiki is available [[Sitemap|here]].
+
+==Acknowledgments==
+
+* Thanks to [http://www.atlassian.com/software/clover/ Atlassian Clover] for their support.
+* YourKit is kindly supporting open source projects with its full-featured Java Profiler. YourKit, LLC is the creator of innovative and intelligent tools for profiling Java and .NET applications. Take a look at YourKit's leading software products:
+** [http://www.yourkit.com/java/profiler/index.jsp YourKit Java Profiler] and
+** [http://www.yourkit.com/.net/profiler/index.jsp YourKit .NET Profiler].
+
+==Suggestions==
+
+Vote for your suggestions [https://fundry.com/project/83-ical4j here]
