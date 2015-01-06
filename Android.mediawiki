@@ -173,4 +173,61 @@ As a result I *believe* (untested) that you won't need to include these dependen
 </project>
 </pre>
 
+==Reducing Android-footprint by using proguard==
+
+ical4j has several groovy classes that are not supported by android
+and fortunately you can live without them under android.
+
+You can remove unused staff from your android app using proguard.
+
+Here is a working example from https://github.com/k3b/CalendarIcsAdapter
+
+<pre>
+#  proguard-rules.txt
+#
+## ical4j also contains groovy code which is not used in android
+-dontwarn groovy.**
+-dontwarn org.codehaus.groovy.**
+-dontwarn org.apache.commons.logging.**
+-dontwarn sun.misc.Perf
+
+-dontnote com.google.vending.**
+-dontnote com.android.vending.licensing.**
+
+###################
+# Get rid of #can't find referenced method in library class java.lang.Object# warnings for clone() and finalize()
+# Warning: net.fortuna.ical4j.model.CalendarFactory: can't find referenced method 'void finalize()' in library class java.lang.Object
+# Warning: net.fortuna.ical4j.model.ContentBuilder: can't find referenced method 'java.lang.Object clone()' in library class java.lang.Object
+# for details see http://stackoverflow.com/questions/23883028/how-to-fix-proguard-warning-cant-find-referenced-method-for-existing-methods
+-dontwarn net.fortuna.ical4j.model.**
+
+###############
+# I use proguard only to remove unused stuff and to keep the app small.
+# I donot want to obfuscate (rename packages, classes, methods, ...) since this is open source
+-keepnames class ** { *; }
+-keepnames interface ** { *; }
+-keepnames enum ** { *; }
+
+</pre>
+
+Statistics:
+
+* without proguard obfuscation: 932 classes; apk 911kb.
+* with proguard obfuscation: 365 classes;apk 505kb
+
+Note: If you want to use proguard with gradle you need
+
+<pre>
+    buildTypes {
+        release {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+        }
+        debug {
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android.txt'), 'proguard-rules.txt'
+        }
+    }
+</pre>
+
 Further instructions on reducing the size of your APK using Proguard are available [http://code.google.com/p/maven-android-plugin/wiki/ProGuard here].
