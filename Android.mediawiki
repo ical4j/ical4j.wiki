@@ -1,5 +1,45 @@
 You can use iCal4j directly in your Android applications. Instructions for adding third-party libraries in Eclipse available [http://code.google.com/android/kb/commontasks.html#addexternallibrary here].
 
+==Gradle/AndroidStudio==
+
+You can use iCal4j with your AndroidStudio/gradle buildfile.
+This is a working build.gradle example taken from https://github.com/k3b/CalendarIcsAdapter
+
+<pre>
+apply plugin: 'android'
+
+configurations {
+	// referenced in some portable lib. use android internal instead
+	compile.exclude group: 'commons-logging' 
+}
+
+android {
+	compileSdkVersion 19
+	buildToolsVersion '20'
+
+	packagingOptions {
+		// prevent duplicate files
+		exclude 'META-INF/LICENSE.txt'
+		exclude 'META-INF/NOTICE.txt'
+
+		//!!! andoird buildToolsVersion 19.0.3 does not support exclude with wildcards yet :-(
+		exclude('org/apache/commons/codec/language/bm/*.txt')		//  124 files (uncompressed 215kb) with unused language specific rules
+	}
+
+	defaultConfig {
+		minSdkVersion 7
+		targetSdkVersion 19
+	}
+}
+
+dependencies {
+	compile 'org.mnode.ical4j:ical4j:1.0.5'
+	compile 'backport-util-concurrent:backport-util-concurrent:3.1'
+	compile 'commons-codec:commons-codec:1.8'
+	compile 'commons-lang:commons-lang:2.6'
+}
+</pre>
+
 ==Eclipse==
 
 The [http://developer.android.com/sdk/eclipse-adt.html Android eclipse plugin] is quite useful for creating Android projects, just remember that to make resources visible to the iCal4j library they should be added to the 'src' directory rather than 'res'. For example;
