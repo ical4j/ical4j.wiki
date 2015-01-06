@@ -215,7 +215,7 @@ Statistics:
 * without proguard obfuscation: 932 classes; apk 911kb.
 * with proguard obfuscation: 365 classes;apk 505kb
 
-Note: If you want to use proguard with gradle you need
+Note: If you want to use proguard with gradle your build.gradle also needs this:
 
 <pre>
     buildTypes {
