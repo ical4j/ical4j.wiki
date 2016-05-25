@@ -58,12 +58,13 @@ Output:
 
 <strong>Q.</strong> Does iCal4j work with Android? I tried using it in my Android project but I get a <em>"verifier rejected class"</em> error.
 
-<strong>A.</strong> iCal4j does seem to work with Android, however you must remember to include the following iCal4j dependencies in addition to the iCal4j library:
+<strong>A.</strong> iCal4j does works with Android, however you must remember to include the following iCal4j dependencies in addition to the iCal4j library:
 
 * commons-lang
 * commons-logging (Possibly optional - due to unofficial inclusion with Android)
 * commons-codec (Possibly optional - due to unofficial inclusion with Android)
 
+For more details see [here](Android).
 
 <strong>Q.</strong> How do I create a meeting request in MS Outlook that can be accepted by the Organizer?
 
