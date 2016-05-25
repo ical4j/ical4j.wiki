@@ -64,7 +64,7 @@ Output:
 * commons-logging (Possibly optional - due to unofficial inclusion with Android)
 * commons-codec (Possibly optional - due to unofficial inclusion with Android)
 
-For more details see [here](Android).
+For more details see https://github.com/ical4j/ical4j/wiki/Android.
 
 <strong>Q.</strong> How do I create a meeting request in MS Outlook that can be accepted by the Organizer?
 
