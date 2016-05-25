@@ -35,4 +35,6 @@ The projects listed on this page use iCal4j to provide support for the [http://w
 |-
 |[http://www.scalix.com Scalix]||Linux email, calendaring and messaging||[http://www.scalix.com/community/opensource/licensing.php SPL]
 |-
+|[https://github.com/k3b/CalendarIcsAdapter/ Android CalendarIcsAdapter]||Im- and export between ics file and android calendar||[http://www.opensource.org/licenses/gpl-license.php GPL]
+|-
 |}
