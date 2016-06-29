@@ -191,10 +191,11 @@ You can also use [http://groovy.codehaus.org/Grape Grape] to manage your iCal4j 
 Then you can use scripts like this without any dependency configuration required:
 
 <pre>
-import net.fortuna.ical4j.model.ContentBuilder
+import net.fortuna.ical4j.vcard.ContentBuilder
 import net.fortuna.ical4j.model.property.DtStamp
 
-@Grab(group='net.fortuna.ical4j', module='ical4j', version='1.0-rc3')
+@Grab(group='org.mnode.ical4j', module='ical4j', version='1.0.2')
+@Grab(group='org.mnode.ical4j', module='ical4j-vcard', version='0.9.6.2')
 def getCalendar() {
     def builder = new ContentBuilder()
     builder.calendar() {
