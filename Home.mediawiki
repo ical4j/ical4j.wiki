@@ -89,7 +89,7 @@ iCal4j now incorporates a [http://maven.apache.org Maven] 2 build process. More 
 * [http://www.lunatech.com/archives/2006/04/19/icalendar-feeds iCalendar feeds using iCal4j]
 * [http://www.twproject.com/icalendar.page Integrate your Java agenda and iCalendar clients (Outlook) with iCal4j]
 * [http://en.wikipedia.org/ Wikipedia] on [http://en.wikipedia.org/wiki/ICalendar iCalendar].
-* [http://blogs.sun.com/arnaudq/entry/icalendar_to_xml_conversion_using iCalendar to XML conversion using ical4j]
+* [https://blogs.oracle.com/arnaudq/entry/icalendar_to_xml_conversion_using iCalendar to XML conversion using ical4j]
 * [http://msdn.microsoft.com/en-us/library/ee159939.aspx MSDN iCalendar Extensions]
 
 ==Frequently Asked Questions==
