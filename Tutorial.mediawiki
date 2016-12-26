@@ -10,9 +10,8 @@ Extract the files included in the zip archive to a folder on your hard drive.
 
 ==Build (Optional)==
 
-If you choose to download the source distribution you will need to build the library. This can be done using the [http://ant.apache.org/ Ant] build script (build.xml) found in the root directory. The Ant target to package an iCal4j JAR file is called 'package'.
+If you choose to download the source distribution you will need to build the library. This can be done using the [http://gradle.org/ Gradle] build script (build.gradle) found in the root directory.
 
-You may also choose to use [http://maven.apache.org Maven] to build iCal4j using the pom.xml project descriptor also found in the root directory.
 
 ==Include in your Classpath==
 
