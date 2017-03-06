@@ -12,9 +12,8 @@ iCal4j Connector requires a minimum of Java 5 due to the use of features introdu
 
 ===Project Information===
 
-* [http://build.mnode.org/projects/ical4j-connector/ Project Home]
-* [http://ical4j.hg.sourceforge.net/hgweb/ical4j/ical4j-connector/ Source Repository]
-* [http://build.mnode.org/projects/ical4j-connector/apidocs/ Javadocs]
+* [http://github.com/ical4j/ical4j-connector/ Project Home]
+* [http://ical4j.github.io/docs/ical4j-connector/api/ Javadocs]
 
 ===Download===
 

@@ -32,8 +32,8 @@ None.
 
 ===Project Information===
 
-* [http://build.mnode.org/projects/ical4j-zoneinfo-outlook/ Project Home]
-* [http://ical4j.hg.sourceforge.net/hgweb/ical4j/ical4j-zoneinfo-outlook/ Source Repository]
+* [http://github.com/ical4j/ical4j-zoneinfo-outlook/ Project Home]
+* [http://ical4j.github.io/docs/ical4j-zoneinfo-outlook/api/ Javadocs]
 
 ===Download===
 

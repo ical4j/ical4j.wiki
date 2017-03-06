@@ -8,11 +8,10 @@ iCal4j requires a minimum of Java 1.4 due to the use of features introduced in t
 
 ===Project Information===
 
-* [http://build.mnode.org/projects/ical4j/ Project Home]
-* [http://ical4j.hg.sourceforge.net/hgweb/ical4j/ Browse Source Repository]
-* [http://build.mnode.org/projects/ical4j/apidocs/index.html API Documentation]
+* [http://github.com/ical4j/ical4j/ Project Home]
+* [http://ical4j.github.io/docs/ical4j/api/ API Documentation]
 * [http://sourceforge.net/forum/?group_id=107024 Support Forums]
-* [http://build.mnode.org/projects/ical4j/license.html License]
+* [http://github.com/ical4j/ical4j/license.html License]
 
 ===Download===
 
@@ -72,7 +71,7 @@ iCal4j now incorporates a [http://maven.apache.org Maven] 2 build process. More 
 
 ==Resources==
 
-* Information regarding code coverage and other project reports is available in the [http://build.mnode.org/projects/ical4j Project Documentation].
+* Information regarding code coverage and other project reports is available in the [http://github.com/ical4j/ical4j Project Documentation].
 
 * For information regarding specification support, please see the [[Compliance|RFC Compliance]] page.
 
