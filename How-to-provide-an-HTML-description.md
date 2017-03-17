@@ -2,9 +2,9 @@ Starting with Outlook 2010, Outlook can now recognize HTML formatted content in 
 
 Here are the steps to add an alternate description in HTML with ical4j:
 
-# Create a ParameterList containing a XParameter("FMTTYPE", "text/html").
-# Create a XProperty with name "X-ALT-DESC", FMTTYPE parameterList and html.
-# Add the XProperty to your VEvent.
++ Create a ParameterList containing a XParameter("FMTTYPE", "text/html").
++ Create a XProperty with name "X-ALT-DESC", FMTTYPE parameterList and html.
++ Add the XProperty to your VEvent.
 
 Example code:
 
