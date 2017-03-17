@@ -2,9 +2,9 @@ Starting with Outlook 2010, Outlook can now recognize HTML formatted content in 
 
 Here are the steps to add an alternate description in HTML with ical4j:
 
-1 Create a ParameterList containing a XParameter("FMTTYPE", "text/html").
-2 Create a XProperty with name "X-ALT-DESC", FMTTYPE parameterList and html.
-3 Add the XProperty to your VEvent.
+# Create a ParameterList containing a XParameter("FMTTYPE", "text/html").
+# Create a XProperty with name "X-ALT-DESC", FMTTYPE parameterList and html.
+# Add the XProperty to your VEvent.
 
 Example code:
 
@@ -12,11 +12,9 @@ Example code:
 
         HostInfo hostInfo = new SimpleHostInfo("myHostName");
         UidGenerator ug = new UidGenerator(hostInfo, "1");
-
         TimeZoneRegistry registry = TimeZoneRegistryFactory.getInstance().createRegistry();
         VTimeZone tz = registry.getTimeZone("US/Eastern").getVTimeZone();
         TzId tzParam = new TzId(tz.getProperties().getProperty(Property.TZID).getValue());
-
         iCalendar.getProperties().add(new ProdId("-//MyCalendarApp v1.0//EN"));
         iCalendar.getProperties().add(Version.VERSION_2_0);
         iCalendar.getProperties().add(CalScale.GREGORIAN);
@@ -27,18 +25,18 @@ Example code:
         ParameterList htmlParameters = new ParameterList();
         XParameter fmtTypeParameter = new XParameter("FMTTYPE", "text/html");
         htmlParameters.add(fmtTypeParameter);
+        
         DateTime startTime, endTime;
         try {
             startTime = new DateTime("20171127T150000");
             endTime = new DateTime("20171127T160000");
         } catch (ParseException pe) {
-            // yyyymmddTHHmmss is the correct format, but make the compiler happy...
+            // yyyymmddTHHmmss is the correct format, but to make the compiler happy...
             startTime = new DateTime();
             endTime = startTime;
         }
 
         VEvent vevent = new VEvent(startTime, endTime, "Scott's Birthday Party");
-
         vevent.getProperties().add(ug.generateUid());
         vevent.getProperties().getProperty(Property.DTSTAMP).getParameters().add(tzParam);
         vevent.getProperties().getProperty(Property.DTSTART).getParameters().add(tzParam);
