@@ -38,6 +38,7 @@ iCal4j requires a minimum of Java 1.4 due to the use of features introduced in t
 * [[Indexing|Component and Property indexing]]
 * [[Recur|Recurring events]]
 * [[ModelExtensions|Object model extensions]]
+* [[HTMLDESC|Providing an alternate HTML description]]
 
 ===Maven 2===
 
