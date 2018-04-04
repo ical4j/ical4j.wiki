@@ -8,7 +8,7 @@ All iCal4j artifacts may now be found in the maven central repository. To add a 
   <dependencies>
     <dependency>
       <groupId>org.mnode.ical4j</groupId>
-      <artifactId>ical4j</artifactId>
+      <artifactId>ical4j</artifacId>
       <version>1.0.2</version>
     </dependency>
     ...
