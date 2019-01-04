@@ -2,7 +2,7 @@
 
 <strong>A.</strong> I guess this is a question everyone is confronted with these days - I think much of the hostility towards commons logging is way overdone, but here are my reasons anyway: 
  
-# I like log4j. I think its easier to use that java.util.logging. That's not to say that java.util.logging won't get better, or maybe another logging API will surpass log4j. So I'd like to leave the option open. 
+# I like log4j. I think its easier to use than java.util.logging. That's not to say that java.util.logging won't get better, or maybe another logging API will surpass log4j. So I'd like to leave the option open. 
 # Following on from that, I also believe that the users of iCal4j should be free to choose what logging API they use. I don't want to force iCal4j users to use log4j just because I prefer it. 
 # Commons logging is much smaller than log4j, so it is more friendly to include in the iCal4j distribution. Adding log4j would add an extra few hundred kilobytes. 
 # I have seen many of the arguments against commons logging, and to some extent I agree: if you have a controlled development environment you may as well impose a concrete logging implementation (e.g. log4j). But with iCal4j I want to leave the choice up to the users (see 2. again!).
