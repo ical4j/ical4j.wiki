@@ -71,3 +71,19 @@ As of 1.0-rc2 iCal4j will include support for automatically updating the built-i
 <pre>net.fortuna.ical4j.timezone.update.enabled=false</pre>
 
 <em>NOTE: It is recommend that you create a custom TimeZoneRegistryFactory, as described above, to create such a TimeZoneRegistryImpl instance</em>
+
+==Using Datetime
+
+When creating Events, make sure, that you pass in the time zone for the date:
+
+    
+        TimeZoneRegistry registry = TimeZoneRegistryFactory.getInstance().createRegistry();
+        TimeZone timezone = registry.getTimeZone("Europe/Berlin");
+        VTimeZone tz = timezone.getVTimeZone();
+
+        [..]
+
+        DateTime start = new DateTime(startDate, timezone);
+        DateTime end = new DateTime(endDate, timezone);
+        VEvent meeting = new VEvent(start, end, "text");
+
