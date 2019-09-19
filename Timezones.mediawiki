@@ -72,10 +72,9 @@ As of 1.0-rc2 iCal4j will include support for automatically updating the built-i
 
 <em>NOTE: It is recommend that you create a custom TimeZoneRegistryFactory, as described above, to create such a TimeZoneRegistryImpl instance</em>
 
-==Using Datetime
+==Creating events with timezones==
 
-When creating Events, make sure, that you pass in the time zone for the date:
-
+When creating Events, make sure, that you properly set the time zone within the DateTime object:
     
         TimeZoneRegistry registry = TimeZoneRegistryFactory.getInstance().createRegistry();
         TimeZone timezone = registry.getTimeZone("Europe/Berlin");
