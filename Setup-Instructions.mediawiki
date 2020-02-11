@@ -1,4 +1,4 @@
-This tutorial is designed to help you get up and running with iCal4j as quickly as possible.
+These instructions are designed to help you get a basic setup, to be able to start coding with iCal4j.
 
 ==Download==
 
